@@ -57,22 +57,3 @@
 - **Automation:** GitHub Actions CI/CD, scheduled jobs, headless browser & API pipelines
 
 </details>
-
-<details>
-<summary><b>📊 Activity & Streak</b></summary>
-
-<br/>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Scott-builds&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Scott-builds&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
-</p>
-
-</details>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Scott-builds&style=for-the-badge&color=0e75b6)
